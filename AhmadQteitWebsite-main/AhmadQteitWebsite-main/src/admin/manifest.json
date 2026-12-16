@@ -1,0 +1,656 @@
+[
+ {
+  "key": "Please choose one.",
+  "en": "Please choose one.",
+  "ar": "يرجى اختيار إجابة.",
+  "section": "Apply"
+ },
+ {
+  "key": "Please fill this in.",
+  "en": "Please fill this in.",
+  "ar": "يرجى تعبئة هذا الحقل.",
+  "section": "Apply"
+ },
+ {
+  "key": "Enter a valid email address.",
+  "en": "Enter a valid email address.",
+  "ar": "أدخل بريدًا إلكترونيًا صحيحًا.",
+  "section": "Apply"
+ },
+ {
+  "key": "Start with your country code, for example +962.",
+  "en": "Start with your country code, for example +962.",
+  "ar": "ابدأ برمز الدولة، مثال: 962+",
+  "section": "Apply"
+ },
+ {
+  "key": "This number looks too short.",
+  "en": "This number looks too short.",
+  "ar": "يبدو الرقم قصيرًا جدًا.",
+  "section": "Apply"
+ },
+ {
+  "key": "Please write a little more (at least 15 characters).",
+  "en": "Please write a little more (at least 15 characters).",
+  "ar": "اكتب قليلًا أكثر (15 حرفًا على الأقل).",
+  "section": "Apply"
+ },
+ {
+  "key": "Please confirm to continue.",
+  "en": "Please confirm to continue.",
+  "ar": "يرجى التأكيد للمتابعة.",
+  "section": "Apply"
+ },
+ {
+  "key": "We could not send your request. Please try again in a moment.",
+  "en": "We could not send your request. Please try again in a moment.",
+  "ar": "تعذّر إرسال طلبك. حاول مرة أخرى بعد قليل.",
+  "section": "Apply"
+ },
+ {
+  "key": "Ready to ",
+  "en": "Ready to ",
+  "ar": "هل أنت مستعد ",
+  "section": "Apply"
+ },
+ {
+  "key": "book a consultation?",
+  "en": "book a consultation?",
+  "ar": "لحجز استشارة؟",
+  "section": "Apply"
+ },
+ {
+  "key": "Places are limited. Answer a few short questions so I can prepare for your consultation.",
+  "en": "Places are limited. Answer a few short questions so I can prepare for your consultation.",
+  "ar": "الأماكن محدودة. أجب عن بضعة أسئلة قصيرة لأستعد لاستشارتك.",
+  "section": "Apply"
+ },
+ {
+  "key": "Two short steps, about two minutes",
+  "en": "Two short steps, about two minutes",
+  "ar": "خطوتان قصيرتان، حوالي دقيقتين",
+  "section": "Apply"
+ },
+ {
+  "key": "I read every request myself",
+  "en": "I read every request myself",
+  "ar": "أقرأ كل طلب بنفسي",
+  "section": "Apply"
+ },
+ {
+  "key": "If it is a fit, I will contact you to set a time for your consultation",
+  "en": "If it is a fit, I will contact you to set a time for your consultation",
+  "ar": "إذا كان هناك توافق، سأتواصل معك لنحدد موعد استشارتك",
+  "section": "Apply"
+ },
+ {
+  "key": "Your details",
+  "en": "Your details",
+  "ar": "بياناتك",
+  "section": "Apply"
+ },
+ {
+  "key": "Full name",
+  "en": "Full name",
+  "ar": "الاسم الكامل",
+  "section": "Apply"
+ },
+ {
+  "key": "WhatsApp number",
+  "en": "WhatsApp number",
+  "ar": "رقم واتساب",
+  "section": "Apply"
+ },
+ {
+  "key": "(with country code)",
+  "en": "(with country code)",
+  "ar": "(مع رمز الدولة)",
+  "section": "Apply"
+ },
+ {
+  "key": "Email",
+  "en": "Email",
+  "ar": "البريد الإلكتروني",
+  "section": "Apply"
+ },
+ {
+  "key": "Country",
+  "en": "Country",
+  "ar": "الدولة",
+  "section": "Apply"
+ },
+ {
+  "key": "Choose your country",
+  "en": "Choose your country",
+  "ar": "اختر دولتك",
+  "section": "Apply"
+ },
+ {
+  "key": "Continue →",
+  "en": "Continue →",
+  "ar": "متابعة ←",
+  "section": "Apply"
+ },
+ {
+  "key": "Your trading",
+  "en": "Your trading",
+  "ar": "تداولك",
+  "section": "Apply"
+ },
+ {
+  "key": "How long have you been trading?",
+  "en": "How long have you been trading?",
+  "ar": "منذ متى تتداول؟",
+  "section": "Apply"
+ },
+ {
+  "key": "Where are you right now?",
+  "en": "Where are you right now?",
+  "ar": "أين أنت الآن؟",
+  "section": "Apply"
+ },
+ {
+  "key": "How many hours a week can you give to this?",
+  "en": "How many hours a week can you give to this?",
+  "ar": "كم ساعة في الأسبوع يمكنك تخصيصها؟",
+  "section": "Apply"
+ },
+ {
+  "key": "What do you want to get out of the mentorship?",
+  "en": "What do you want to get out of the mentorship?",
+  "ar": "ما الذي تريد تحقيقه من الإرشاد؟",
+  "section": "Apply"
+ },
+ {
+  "key": "Tell me briefly about your trading journey",
+  "en": "Tell me briefly about your trading journey",
+  "ar": "حدّثني باختصار عن رحلتك في التداول",
+  "section": "Apply"
+ },
+ {
+  "key": "(optional)",
+  "en": "(optional)",
+  "ar": "(اختياري)",
+  "section": "Apply"
+ },
+ {
+  "key": "Leave this empty",
+  "en": "Leave this empty",
+  "ar": "اترك هذا فارغًا",
+  "section": "Apply"
+ },
+ {
+  "key": "I understand that trading involves risk and profits are not guaranteed. I agree to be contacted.",
+  "en": "I understand that trading involves risk and profits are not guaranteed. I agree to be contacted.",
+  "ar": "أدرك أن التداول ينطوي على مخاطرة ولا توجد ضمانات للأرباح، وأوافق على التواصل معي.",
+  "section": "Apply"
+ },
+ {
+  "key": "← Back",
+  "en": "← Back",
+  "ar": "رجوع →",
+  "section": "Apply"
+ },
+ {
+  "key": "Sending...",
+  "en": "Sending...",
+  "ar": "جارٍ الإرسال...",
+  "section": "Apply"
+ },
+ {
+  "key": "Book my consultation",
+  "en": "Book my consultation",
+  "ar": "احجز استشارتي",
+  "section": "Apply"
+ },
+ {
+  "key": "Consultation request received",
+  "en": "Consultation request received",
+  "ar": "تم استلام طلب الاستشارة",
+  "section": "Apply"
+ },
+ {
+  "key": "Preview mode",
+  "en": "Preview mode",
+  "ar": "وضع المعاينة",
+  "section": "Apply"
+ },
+ {
+  "key": "Thank you. I will review it personally and be in touch if there is a fit.",
+  "en": "Thank you. I will review it personally and be in touch if there is a fit.",
+  "ar": "شكرًا لك. سأراجع طلبك بنفسي وأتواصل معك إذا كان هناك توافق.",
+  "section": "Apply"
+ },
+ {
+  "key": "This form is not connected to a CRM yet, so nothing was sent. This is exactly what the CRM would receive, including the fit score and tier used for filtering.",
+  "en": "This form is not connected to a CRM yet, so nothing was sent. This is exactly what the CRM would receive, including the fit score and tier used for filtering.",
+  "ar": "هذا النموذج غير متصل بنظام CRM بعد، لذلك لم يُرسل شيء. هذا بالضبط ما سيستقبله النظام، بما فيه درجة الملاءمة والفئة.",
+  "section": "Apply"
+ },
+ {
+  "key": "Copied",
+  "en": "Copied",
+  "ar": "تم النسخ",
+  "section": "Apply"
+ },
+ {
+  "key": "Copy payload",
+  "en": "Copy payload",
+  "ar": "نسخ البيانات",
+  "section": "Apply"
+ },
+ {
+  "key": "Client results & feedback",
+  "en": "Client results & feedback",
+  "ar": "نتائج وآراء العملاء",
+  "section": "Clients"
+ },
+ {
+  "key": "Sample",
+  "en": "Sample",
+  "ar": "نموذج",
+  "section": "Clients"
+ },
+ {
+  "key": "Book a consultation",
+  "en": "Book a consultation",
+  "ar": "احجز استشارة",
+  "section": "Clients"
+ },
+ {
+  "key": "You do not have to learn this alone.",
+  "en": "You do not have to learn this alone.",
+  "ar": "ما رح تتعلم كل هاد لحالك.",
+  "section": "Community"
+ },
+ {
+  "key": "I have a community of people learning order flow and options flow together. Ask questions, share charts, grow with others. Anyone can join.",
+  "en": "I have a community of people learning order flow and options flow together. Ask questions, share charts, grow with others. Anyone can join.",
+  "ar": "عندي مجتمع من الناس بتعلّموا Order Flow وOptions Flow. اسأل، وشارك صفقاتك وتحليلاتك، واستفد من خبرات غيرك. الانضمام مفتوح للجميع.",
+  "section": "Community"
+ },
+ {
+  "key": "Join the community",
+  "en": "Join the community",
+  "ar": "انضم إلى المجتمع",
+  "section": "Community"
+ },
+ {
+  "key": "Two ways to see how the price changes. ",
+  "en": "Two ways to see how the price changes. ",
+  "ar": "طريقتان لرؤية كيف يتغير السعر. ",
+  "section": "Flow"
+ },
+ {
+  "key": "Stronger together.",
+  "en": "Stronger together.",
+  "ar": "وهما أقوى معًا.",
+  "section": "Flow"
+ },
+ {
+  "key": "Order flow shows me what is happening behind the price change.",
+  "en": "Order flow shows me what is happening behind the price change.",
+  "ar": "Order Flow يُريني ما يحدث وراء تغيّر السعر.",
+  "section": "Flow"
+ },
+ {
+  "key": "Every candle hides the trades inside it. Order flow opens the candle and shows how many buyers and sellers traded, and who pushed harder.",
+  "en": "Every candle hides the trades inside it. Order flow opens the candle and shows how many buyers and sellers traded, and who pushed harder.",
+  "ar": "كل شمعة تُخفي في داخلها صفقات كثيرة. Order Flow يفتح الشمعة ويُريني كم تداول المشترون والبائعون، ومن منهم دفع بقوة أكبر.",
+  "section": "Flow"
+ },
+ {
+  "key": "Animated order flow chart: candles, supply and demand zones, cumulative delta and order markers",
+  "en": "Animated order flow chart: candles, supply and demand zones, cumulative delta and order markers",
+  "ar": "شارت Order Flow متحرك: شموع ومناطق عرض وطلب ودلتا تراكمية وعلامات أوامر",
+  "section": "Flow"
+ },
+ {
+  "key": "Options flow shows me where big money is positioned.",
+  "en": "Options flow shows me where big money is positioned.",
+  "ar": "Options Flow يُريني أين تتمركز الأموال الكبيرة.",
+  "section": "Flow"
+ },
+ {
+  "key": "An option is a contract to buy or sell at a set price by a set date. Big institutions use them a lot, so their activity shows where large money is placed.",
+  "en": "An option is a contract to buy or sell at a set price by a set date. Big institutions use them a lot, so their activity shows where large money is placed.",
+  "ar": "خيار هو عقد لشراء أو بيع أصل بسعر محدد قبل تاريخ محدد. المؤسسات الكبرى تستخدمه كثيرًا، لذلك يكشف نشاطه أين تتمركز الأموال الكبيرة.",
+  "section": "Flow"
+ },
+ {
+  "key": "tested",
+  "en": "tested",
+  "ar": "تم اختباره",
+  "section": "Flow"
+ },
+ {
+  "key": "Animated options flow chart: candles and call and put levels",
+  "en": "Animated options flow chart: candles and call and put levels",
+  "ar": "شارت Options Flow متحرك: شموع ومستويات Call وPut",
+  "section": "Flow"
+ },
+ {
+  "key": "Animated chart: price reaches an options flow level and order flow shows who wins",
+  "en": "Animated chart: price reaches an options flow level and order flow shows who wins",
+  "ar": "شارت متحرك: السعر يصل إلى مستوى من Options Flow وOrder Flow يُظهر من الأقوى",
+  "section": "Flow"
+ },
+ {
+  "key": "Key level from options flow",
+  "en": "Key level from options flow",
+  "ar": "المستوى المهم من Options Flow",
+  "section": "Flow"
+ },
+ {
+  "key": "Buyers vs sellers from order flow",
+  "en": "Buyers vs sellers from order flow",
+  "ar": "المشترون مقابل البائعين من Order Flow",
+  "section": "Flow"
+ },
+ {
+  "key": "Options flow is my map.",
+  "en": "Options flow is my map.",
+  "ar": "Options Flow هو خريطتي.",
+  "section": "Flow"
+ },
+ {
+  "key": "It highlights the important areas before the price reaches them.",
+  "en": "It highlights the important areas before the price reaches them.",
+  "ar": "يُبرز لي المناطق المهمة قبل أن يصل السعر إليها.",
+  "section": "Flow"
+ },
+ {
+  "key": "Order flow is my view of the road.",
+  "en": "Order flow is my view of the road.",
+  "ar": "Order Flow هو رؤيتي للطريق.",
+  "section": "Flow"
+ },
+ {
+  "key": "It shows what is actually happening when the price gets there.",
+  "en": "It shows what is actually happening when the price gets there.",
+  "ar": "يُريني ما يحدث فعلًا عند السعر الفعلي.",
+  "section": "Flow"
+ },
+ {
+  "key": "One gives me context and key levels. The other gives me confirmation to enter trades. When price reaches a key level, I watch how buyers and sellers behave, then I decide.",
+  "en": "One gives me context and key levels. The other gives me confirmation to enter trades. When price reaches a key level, I watch how buyers and sellers behave, then I decide.",
+  "ar": "الأول يعطيني السياق والمستويات المهمة، والثاني يعطيني التأكيد لدخول الصفقات. عندما يصل السعر إلى مستوى مهم أراقب سلوك المشترين والبائعين، ثم أقرر.",
+  "section": "Flow"
+ },
+ {
+  "key": "Go beyond the ",
+  "en": "Go beyond the ",
+  "ar": "ما وراء ",
+  "section": "Flow"
+ },
+ {
+  "key": "naked chart.",
+  "en": "naked chart.",
+  "ar": "الشارت المجرّد.",
+  "section": "Flow"
+ },
+ {
+  "key": "A normal chart mainly shows the result of what already happened. With order flow and options flow I see the activity behind the candles, so my decisions rest on more evidence than shapes and lines.",
+  "en": "A normal chart mainly shows the result of what already happened. With order flow and options flow I see the activity behind the candles, so my decisions rest on more evidence than shapes and lines.",
+  "ar": "الشارت العادي يُظهر نتيجة ما حدث فقط. مع Order Flow وOptions Flow أرى النشاط خلف الشموع، فتستند قراراتي إلى أدلة أكثر من مجرد أشكال وخطوط.",
+  "section": "Flow"
+ },
+ {
+  "key": "Ahmad Qteit",
+  "en": "Ahmad Qteit",
+  "ar": "أحمد اقطيط",
+  "section": "Footer"
+ },
+ {
+  "key": "Footer",
+  "en": "Footer",
+  "ar": "التذييل",
+  "section": "Footer"
+ },
+ {
+  "key": "Results",
+  "en": "Results",
+  "ar": "النتائج",
+  "section": "Footer"
+ },
+ {
+  "key": "Method",
+  "en": "Method",
+  "ar": "الأسلوب",
+  "section": "Footer"
+ },
+ {
+  "key": "Story",
+  "en": "Story",
+  "ar": "قصتي",
+  "section": "Footer"
+ },
+ {
+  "key": "Community",
+  "en": "Community",
+  "ar": "المجتمع",
+  "section": "Footer"
+ },
+ {
+  "key": "Book",
+  "en": "Book",
+  "ar": "احجز",
+  "section": "Footer"
+ },
+ {
+  "key": "Instagram",
+  "en": "Instagram",
+  "ar": "إنستغرام",
+  "section": "Footer"
+ },
+ {
+  "key": "For education only. Not financial advice. Trading carries a real risk of loss.",
+  "en": "For education only. Not financial advice. Trading carries a real risk of loss.",
+  "ar": "للأغراض التعليمية فقط. ليست نصيحة مالية. التداول ينطوي على خطر حقيقي للخسارة.",
+  "section": "Footer"
+ },
+ {
+  "key": "Past results do not guarantee future results.",
+  "en": "Past results do not guarantee future results.",
+  "ar": "النتائج السابقة لا تضمن نتائج مستقبلية.",
+  "section": "Footer"
+ },
+ {
+  "key": "© 2026 Ahmad Qteit. All rights reserved.",
+  "en": "© 2026 Ahmad Qteit. All rights reserved.",
+  "ar": "© 2026 أحمد اقطيط. جميع الحقوق محفوظة.",
+  "section": "Footer"
+ },
+ {
+  "key": "Dr. Ahmad ",
+  "en": "Dr. Ahmad ",
+  "ar": "د. أحمد ",
+  "section": "Hero"
+ },
+ {
+  "key": "Qteit",
+  "en": "Qteit",
+  "ar": "اقطيط",
+  "section": "Hero"
+ },
+ {
+  "key": "See client results",
+  "en": "See client results",
+  "ar": "شاهد نتائج العملاء",
+  "section": "Hero"
+ },
+ {
+  "key": "Ahmad Qteit smiling, in a dark blazer",
+  "en": "Ahmad Qteit smiling, in a dark blazer",
+  "ar": "أحمد اقطيط مبتسمًا ببدلة داكنة",
+  "section": "Hero"
+ },
+ {
+  "key": "Quick actions",
+  "en": "Quick actions",
+  "ar": "إجراءات سريعة",
+  "section": "Hero"
+ },
+ {
+  "key": "Ahmad Qteit, home",
+  "en": "Ahmad Qteit, home",
+  "ar": "أحمد اقطيط، الرئيسية",
+  "section": "Nav"
+ },
+ {
+  "key": "Main",
+  "en": "Main",
+  "ar": "القائمة الرئيسية",
+  "section": "Nav"
+ },
+ {
+  "key": "Switch to Arabic",
+  "en": "Switch to Arabic",
+  "ar": "Switch to English",
+  "section": "Nav"
+ },
+ {
+  "key": "My results",
+  "en": "My results",
+  "ar": "نتائجي",
+  "section": "Results"
+ },
+ {
+  "key": "Jan 1 to Nov 17, 2026",
+  "en": "Jan 1 to Nov 17, 2026",
+  "ar": "من 1 يناير إلى 17 نوفمبر 2026",
+  "section": "Results"
+ },
+ {
+  "key": "Net profit",
+  "en": "Net profit",
+  "ar": "صافي الربح",
+  "section": "Results"
+ },
+ {
+  "key": "69% of gross profit kept, 31% lost",
+  "en": "69% of gross profit kept, 31% lost",
+  "ar": "احتفظت بـ 69% من إجمالي الربح وخسرت 31%",
+  "section": "Results"
+ },
+ {
+  "key": "Gross profit",
+  "en": "Gross profit",
+  "ar": "إجمالي الربح",
+  "section": "Results"
+ },
+ {
+  "key": "Gross loss",
+  "en": "Gross loss",
+  "ar": "إجمالي الخسارة",
+  "section": "Results"
+ },
+ {
+  "key": "Kept",
+  "en": "Kept",
+  "ar": "المتبقي",
+  "section": "Results"
+ },
+ {
+  "key": "Trades taken",
+  "en": "Trades taken",
+  "ar": "عدد الصفقات",
+  "section": "Results"
+ },
+ {
+  "key": "277 winning trades and 148 losing trades",
+  "en": "277 winning trades and 148 losing trades",
+  "ar": "277 صفقة رابحة و148 صفقة خاسرة",
+  "section": "Results"
+ },
+ {
+  "key": "winning trades",
+  "en": "winning trades",
+  "ar": "صفقة رابحة",
+  "section": "Results"
+ },
+ {
+  "key": "losing trades",
+  "en": "losing trades",
+  "ar": "صفقة خاسرة",
+  "section": "Results"
+ },
+ {
+  "key": "Win rate",
+  "en": "Win rate",
+  "ar": "نسبة الصفقات الرابحة",
+  "section": "Results"
+ },
+ {
+  "key": "277 of 425 trades finished in profit.",
+  "en": "277 of 425 trades finished in profit.",
+  "ar": "277 من أصل 425 صفقة انتهت بربح.",
+  "section": "Results"
+ },
+ {
+  "key": "Expectancy per trade",
+  "en": "Expectancy per trade",
+  "ar": "العائد المتوقع لكل صفقة",
+  "section": "Results"
+ },
+ {
+  "key": "What I make on average per trade, after counting every loss.",
+  "en": "What I make on average per trade, after counting every loss.",
+  "ar": "ما أربحه في المتوسط لكل صفقة بعد احتساب كل الخسائر.",
+  "section": "Results"
+ },
+ {
+  "key": "Maximum drawdown",
+  "en": "Maximum drawdown",
+  "ar": "أقصى تراجع",
+  "section": "Results"
+ },
+ {
+  "key": "The biggest drop from a peak in the account during this period.",
+  "en": "The biggest drop from a peak in the account during this period.",
+  "ar": "أكبر تراجع من قمة الحساب خلال هذه الفترة.",
+  "section": "Results"
+ },
+ {
+  "key": "It started with two words.",
+  "en": "It started with two words.",
+  "ar": "بلّش كل اشي بكلمتين.",
+  "section": "Story"
+ },
+ {
+  "key": "Why not?",
+  "en": "Why not?",
+  "ar": "ليش لا؟",
+  "section": "Story"
+ },
+ {
+  "key": "Ahmad Qteit, my story",
+  "en": "Ahmad Qteit, my story",
+  "ar": "أحمد اقطيط، قصتي",
+  "section": "Story"
+ },
+ {
+  "key": "Video placeholder with Ahmad",
+  "en": "Video placeholder with Ahmad",
+  "ar": "مكان الفيديو مع أحمد",
+  "section": "Story"
+ },
+ {
+  "key": "Watch my story",
+  "en": "Watch my story",
+  "ar": "شاهد قصتي",
+  "section": "Story"
+ },
+ {
+  "key": "[ My video goes here ]",
+  "en": "[ My video goes here ]",
+  "ar": "[ الفيديو هنا ]",
+  "section": "Story"
+ },
+ {
+  "key": "Mindset, discipline, precision, strategy, resilience, leadership.",
+  "en": "Mindset, discipline, precision, strategy, resilience, leadership.",
+  "ar": "العقلية، الانضباط، الدقة، الاستراتيجية، الصلابة، القيادة.",
+  "section": "Ticker"
+ }
+]

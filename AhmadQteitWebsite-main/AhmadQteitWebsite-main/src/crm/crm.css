@@ -1,0 +1,27 @@
+.lead{color:var(--dim);margin:-4px 0 18px;max-width:640px}
+.qlist{margin-bottom:28px}
+.qlist h2,.panelbox h2{font-size:16px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.cnt{background:var(--panel2);border-radius:99px;padding:1px 9px;font-size:12px;color:var(--gold-hi)}.cnt.warn{color:var(--bad)}
+.qrow{display:flex;gap:12px;align-items:center;width:100%;text-align:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;color:inherit;cursor:pointer;font:inherit}
+.qrow:hover{border-color:var(--gold)}
+.qrow .who{flex:1;min-width:0;display:flex;flex-direction:column}.qrow small{color:var(--dim);font-size:12.5px}
+.qrow .when{color:var(--dim);font-size:12.5px;text-align:end}
+.empty.sm{font-size:12.5px;padding:8px 2px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.panelbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.spark.tall{height:110px;margin-top:6px}.dim{color:var(--dim)}
+.bar2{display:grid;grid-template-columns:110px 1fr 36px;gap:10px;align-items:center;margin:7px 0;font-size:13.5px}
+.bar2 div{background:var(--panel2);border-radius:99px;height:10px;overflow:hidden}.bar2 i{display:block;height:100%;background:var(--gold);border-radius:99px}
+.bar2 b{text-align:end;font-weight:600}
+.board{display:grid;grid-template-columns:repeat(6,minmax(190px,1fr));gap:12px;overflow-x:auto;padding-bottom:10px;align-items:start}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:140px}
+.col.over{border-color:var(--gold);background:var(--panel2)}
+.col h3{display:flex;justify-content:space-between;align-items:center;margin:0 2px 10px;font-size:13px}
+.kcard{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;margin-bottom:8px;cursor:grab;display:flex;flex-direction:column;gap:7px}
+.kmain{background:none;border:0;color:inherit;text-align:start;padding:0;cursor:pointer;font:inherit;display:flex;flex-direction:column;gap:2px}
+.kmain small{color:var(--dim);font-size:12px}
+.kcard select{font-size:12px;padding:4px 6px}
+.contact{margin:0 0 14px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.contact h3{margin:0 0 8px}.contact .row{display:flex;gap:8px;margin-bottom:8px}.contact textarea{width:100%;margin-bottom:8px}
+.contact small{display:block;color:var(--dim);font-size:12px;margin-top:6px}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}.board{grid-template-columns:repeat(6,230px)}.qrow{flex-wrap:wrap}.qrow .when{text-align:start;width:100%}}
